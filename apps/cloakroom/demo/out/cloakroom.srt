@@ -1,0 +1,59 @@
+1
+00:00:03,201 --> 00:00:07,607
+Winter party coat checks run smoothly at seven, then collapse
+
+2
+00:00:07,607 --> 00:00:11,941
+at eleven-thirty when sixty guests want their coats at once.
+
+3
+00:00:12,878 --> 00:00:16,362
+Cloakroom shows every held garment on four numbered brass
+
+4
+00:00:16,362 --> 00:00:19,908
+rails, sized from the guest count and outside temperature.
+
+5
+00:00:20,761 --> 00:00:23,660
+Switching to the Dwell time lens highlights coats
+
+6
+00:00:23,660 --> 00:00:25,731
+that have been on the rail longest.
+
+7
+00:00:26,538 --> 00:00:30,825
+Scrubbing the evening forecast shows predicted occupancy crossing
+
+8
+00:00:30,825 --> 00:00:34,188
+ninety percent and raising the overflow rail alert.
+
+9
+00:00:35,052 --> 00:00:38,593
+Switching view-as to Attendant brings up one-tap check-in and
+
+10
+00:00:38,593 --> 00:00:41,322
+ticket retrieval right at the foot of the rail.
+
+11
+00:00:42,136 --> 00:00:46,652
+The Staffing chart uses Erlang C across every fifteen-minute band,
+
+12
+00:00:46,652 --> 00:00:50,826
+flagging the end-of-night crush where three staff are needed.
+
+13
+00:00:51,631 --> 00:00:55,551
+Issuing a ticket stub assigns the next sequential number
+
+14
+00:00:55,551 --> 00:00:59,541
+and rail automatically, and rejects any duplicate number.
+
+15
+00:01:00,350 --> 00:01:05,360
+At close, any remaining held items move cleanly into the Lost property checklist.
